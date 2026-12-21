@@ -198,7 +198,7 @@ func test_the_boss_fight_is_won_by_timing_and_lost_by_mashing() -> void:
 	# player is actually guaranteed, played to the end on twelve seeds by two drivers.
 	#
 	# What this replaced hard-coded one enemy acting once per round against one player. That was
-	# true when it was written and is the exact shape CLAUDE.md calls worse than no gate - it
+	# true when it was written and is the exact shape docs/BATTLE.md calls worse than no gate - it
 	# would have gone on reporting green about a duel the game no longer contains.
 	for seed_value in range(1, 13):
 		var won := BattleDriver.play(_fight(BOSS, BOSS_LEVEL, seed_value),

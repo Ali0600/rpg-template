@@ -1211,7 +1211,7 @@ outcome — shipping nothing — is the part most likely to be re-litigated.
   calls `ProjectSettings.save()` to force an `MCPGameBridge` autoload, and that save **strips
   every comment from `project.godot`**: the QOA-importer explanation and the `config/game`
   refusal note both disappeared, and restoring them by hand did not survive the next build
-  that loaded the plugin. Those comments are load-bearing - CLAUDE.md cites both. The forced
+  that loaded the plugin. Those comments are load-bearing - `docs/CI_AND_TOOLING.md` cites both. The forced
   autoload is then a second problem with no good side: leave the addon in the pack and it
   ships (+1MB, `exec_commands` included); exclude it and every packed boot prints three
   `Failed to instantiate an autoload` errors, which is exactly the log noise #41 removed.
@@ -1224,7 +1224,7 @@ outcome — shipping nothing — is the part most likely to be re-litigated.
 - **Deferred - worth revisiting** if the addon gains a way to run without registering the
   autoload, or if `project.godot` stops carrying documentation worth losing. Revisit hook:
   `_ensure_game_bridge_autoload()` in `addons/godot_mcp/plugin.gd`, and the on-demand recipe
-  in CLAUDE.md.
+  in `docs/CI_AND_TOOLING.md`.
 - **`npx` launch kept** for both, despite `npx` costing 494ms to connect against 64ms for a
   resolved binary. A direct path is machine-specific or an npx cache path that can be
   garbage-collected; portability beat 430ms once per session.

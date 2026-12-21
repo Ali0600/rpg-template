@@ -176,7 +176,12 @@ behaving strangely.
 | `tools/` | Headless scripts and the gate. |
 | `tests/` | 109 test suites for gdUnit4 (a Godot test framework), fixtures, 30 play sessions, and the targets the mutation harness aims at. |
 
-- [CLAUDE.md](CLAUDE.md) — the engineering contract
+- [CLAUDE.md](CLAUDE.md) — the engineering contract: the hard rules, the test rules, the commands
+- The contract by topic: [new games](docs/NEW_GAMES.md) · [flow and saves](docs/FLOW_AND_SAVES.md) ·
+  [terrain and maps](docs/TERRAIN_AND_MAPS.md) · [screens](docs/SCREENS.md) · [battle](docs/BATTLE.md) ·
+  [world and items](docs/WORLD_AND_ITEMS.md) · [audio](docs/AUDIO.md) ·
+  [imported art](docs/IMPORTED_ART.md) · [CI and tooling](docs/CI_AND_TOOLING.md) ·
+  [play sessions](docs/QA_SESSIONS.md)
 - [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) — the seams, and what each one protects
 - [docs/STYLE_GUIDE.md](docs/STYLE_GUIDE.md) — the art rules, and how to change the look
 - [docs/GENRE_CONVENTIONS.md](docs/GENRE_CONVENTIONS.md) — what 2D JRPGs converge on, and where this template sits against it
