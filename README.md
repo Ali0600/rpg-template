@@ -174,7 +174,7 @@ behaving strangely.
 | `games/<id>/` | A game's own code, if it has any. |
 | `assets/generated/` | Build output of `tools/gen_sprites.gd` and `gen_sounds.gd`. Never edit it by hand. |
 | `tools/` | Headless scripts and the gate. |
-| `tests/` | 109 test suites for gdUnit4 (a Godot test framework), fixtures, 30 play sessions, and the targets the mutation harness aims at. |
+| `tests/` | 113 test suites for gdUnit4 (a Godot test framework), fixtures, 31 play sessions, and the targets the mutation harness aims at. |
 
 - [CLAUDE.md](CLAUDE.md) — the engineering contract: the hard rules, the test rules, the commands
 - The contract by topic: [new games](docs/NEW_GAMES.md) · [flow and saves](docs/FLOW_AND_SAVES.md) ·

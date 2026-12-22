@@ -2649,3 +2649,17 @@ brought it back to 4.38:1 whatever the map draws. A see-through strip at 85% sti
 
 **Takeaway:** text drawn outside a window brings its own ground. Measure the worst case over what
 can actually sit behind it, not the background you imagined when you picked the colour.
+
+### A big text move is proven by a second reader
+
+A script that moves text can check its own bookkeeping, but it checks the plan it was given. Whether
+every passage arrived is a separate question, and it needs code that never saw the plan.
+
+**Why it came up:** `CLAUDE.md` was split into ten docs by a script working from line ranges. A second
+script, which knew nothing about those ranges, cut the old file into its 285 paragraphs and bullets and
+looked for each one, word for word, in the new files. It found 280 in exactly one place and named five
+exceptions, which were the five cross-references edited on purpose. A line count could not have said
+that: the new files are longer than the old one, because they gained headings.
+
+**Takeaway:** after moving text, take the original from git, split it into passages, and require each
+to appear exactly once. Every exception should be one you can name in advance.
