@@ -270,7 +270,8 @@ no window.
 one member is standing, over the STANDING only - reviving in a fight is a verb this template does
 not have. At one member it is skipped wholesale, which is both the genre-honest call (a cursor
 with one row is a question whose answer it already has) and what keeps every session recorded
-before M27 pressing the same keys. There is still no ENEMY cursor: fights are one foe.
+before M27 pressing the same keys. `Phase.FOE`, the cursor over the enemies, follows the same rule (Formations,
+above).
 
 **Falling is not losing, and every living member earns the full award.** Zero hp means down, no
 turns, no xp; the fight is lost only when EVERYONE is down. Dragon Quest's xp rule rather than
@@ -375,8 +376,9 @@ timed press stays a property of SWINGING, or the whole fight becomes one reflex 
 menu decides nothing. `Row.MAGIC` sits between Attack and Item - every reference game's order,
 and the row every counting test and play session below it had to move for. A cast the purse
 cannot cover is refused, SAID and costs no turn (money's precedent), and `can_afford()` is the
-one function the screen dims by and the press refuses by, so the two cannot disagree. There is
-no targeting step: fights are 1v1, so an offense spell hits *the* enemy.
+one function the screen dims by and the press refuses by, so the two cannot disagree. An
+offense spell aimed at ONE foe opens the foe cursor when more than one is standing, and skips it when
+only one is.
 
 ## Statuses
 

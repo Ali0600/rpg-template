@@ -68,8 +68,7 @@ Part of the engineering contract in [CLAUDE.md](../CLAUDE.md), and as binding as
 **The README is a landing page, not a changelog, and it was rebuilt from 546 lines to 181 on
 2026-09-03 because nobody had read it top to bottom since the demo changed art.** Its shape is
 the house rule for every repo now - the global agent config's *Repo docs* section, checked by
-`/docs-audit`: a milestone's line goes in `docs/MILESTONES.md` and never here, and "Experience
-Gained" is at most seven bullets a milestone SHARPENS or REPLACES, never appends. The part that is
+`/docs-audit`: a milestone's line goes in `docs/MILESTONES.md` and never here. The part that is
 this project's own: every picture shows the demo as it currently is, and when the art changes the
 shots are retaken from scripted sessions (the `screenshot` op, windowed with `--rendering-driver
 opengl3 --fixed-fps 60`; the dialog box types a character a frame, so wait about 260 frames for a

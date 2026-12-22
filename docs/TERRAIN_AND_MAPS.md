@@ -113,12 +113,6 @@ walks over, which is a legibility fault rather than a matter of taste. It is the
 project that reads two tiles at once, and the shipped bank cannot express the fault, so its mutant
 is judged against a synthetic reciprocal bank.
 
-**This paragraph used to say the opposite, for six milestones.** It read "transitions between two
-RINGED materials are still not drawn" - added by #131 and falsified by #132, the very next PR of
-the same milestone. **A doc that says a feature is missing is the one kind nothing can test**, and
-two other documents copied it. The data file was right the whole time: `data/tiles/lpc32.json`'s
-own `_readme` says "where a path meets water it is the WATER that draws the boundary".
-
 ## Imported terrain
 
 **Imported TERRAIN is the same loop one directory along.** The sheets live at
