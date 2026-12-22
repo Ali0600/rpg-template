@@ -5,6 +5,10 @@ one-glance menu of things still worth trying.
 
 ## Backlog — alternatives worth trying later
 
+- **Rules files that load themselves** — the topic docs `CLAUDE.md` points at, as path-scoped
+  `.claude/rules/*.md`, weighed when the contract was split (2026-12-22). Worth it if a rule is broken
+  because nobody opened its doc. Revisit hook: the table in `CLAUDE.md` section 2, and the path list
+  in `tools/ci_changed.sh` with its twin in `ci.yml`.
 - **The katana, the scimitar and the alternate longsword** — three more swords whose swing the generator
   draws on 128px frames, refused by the composer when M50.4 composed them: their swing files are 13 columns
   wide with art in the first six only, where a 128px swing file is expected to be exactly six. Revisit
@@ -4121,3 +4125,23 @@ only until the player first moves and the hint fades - and the band fades with i
 **As built, 2026-09-21:** differenced against `main`, 12,428 pixels change, every one of them inside
 the bottom 28 screen pixels and none above. The band holds exactly two colours, fill and text, so the
 glyphs land on whole pixels, with six screen pixels above and below the words.
+
+## The contract's detail lives in `docs/`, not in rules files that load themselves — *2026-12-22*
+
+`CLAUDE.md` had grown to 178,714 characters and loads in full every session, against a cap of 40,000
+the owner set. The detail had to leave, and there were two places to put it. The session that did the
+split made this choice and named the trade-off in its report; the owner then approved the merge (#215).
+
+- **Topic docs under `docs/`**, with a table in `CLAUDE.md` section 2 saying which to read before
+  touching what.
+- **Path-scoped `.claude/rules/*.md`**, which load by themselves when a matching file is read.
+
+**Chosen: topic docs.** They sit where every other growing document does, a person can find them, and
+`tools/ci_changed.sh` already treats `docs/` as prose. The cost is real: nothing makes an agent open
+one, so the rules bind only if the table is followed.
+
+- `.claude/rules/*.md` - `deferred — worth trying if a rule in a topic doc is broken because nobody
+  opened it`. Each edit to one would run the whole gate until the CI filter learned the path.
+
+**Revisit hook:** the table in `CLAUDE.md` section 2, whose left column is already the list of paths a
+rules file would name; and the path list in `tools/ci_changed.sh` with its twin in `ci.yml`.

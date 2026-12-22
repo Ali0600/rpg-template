@@ -106,7 +106,7 @@ rules are testable without a disk and the same reading is used by the gate that 
 
 It does not edit `project.godot`, and prints the line to add instead: `ProjectSettings.save()`
 strips every comment out of that file. With more than one game and nothing choosing between them,
-the boot refuses rather than guessing.
+the title offers them rather than guessing ([NEW_GAMES.md](NEW_GAMES.md)).
 
 - **Which game runs** → a manifest in `data/games/`: start map, spawn, player character,
   config, controls hint. `--game=<id>` beats `config/game` in `project.godot`, which beats
